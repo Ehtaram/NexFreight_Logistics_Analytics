@@ -1,0 +1,7 @@
+hub_id,hub_name,region,state,free_detention_hrs,detention_rate_per_hr
+HUB_MUM,Bhiwandi_WH,West,Maharashtra,4.0,950.0
+HUB_DEL,Gurugram_WH,North,Haryana,4.0,900.0
+HUB_BLR,Bengaluru_WH,South,Karnataka,4.0,850.0
+HUB_CHN,Chennai_WH,South,Tamil Nadu,4.0,800.0
+HUB_KOL,Kolkata_WH,East,West Bengal,4.0,750.0
+HUB_HYD,Hyderabad_WH,South,Telangana,4.0,800.0

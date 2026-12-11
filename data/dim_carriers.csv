@@ -1,0 +1,6 @@
+carrier_id,carrier_name,service_type,base_rate_per_ton_km,sla_reliability_index,avg_delay_bias_hrs
+CAR_01,BlueDart_B2B,Express_FTL,4.45,0.94,1.0
+CAR_02,Delhivery_Freight,Part_Truckload,3.85,0.89,2.5
+CAR_03,Rivigo_Linehaul,Relay_FTL,4.1,0.92,1.5
+CAR_04,Safexpress_Cargo,Surface_LTL,3.6,0.84,4.2
+CAR_05,Gati_KWE,Surface_LTL,3.45,0.81,5.1
